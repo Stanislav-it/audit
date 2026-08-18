@@ -1,0 +1,9 @@
+out/
+cache/
+broadcast/
+lib/
+*.log
+.forge_*
+.last_eth_block
+.env
+.DS_Store

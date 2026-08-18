@@ -1,0 +1,19 @@
+LOCAL SETUP
+
+1. Delete the old contents of:
+   C:\00000000000
+
+2. Extract THIS ZIP directly into:
+   C:\00000000000
+
+3. Git Bash:
+
+   cd /c/00000000000
+   bash run.sh
+
+4. If the PoC passes, upload:
+
+   bash upload.sh
+
+Target GitHub repository:
+https://github.com/Stanislav-it/audit
